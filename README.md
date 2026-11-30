@@ -21,6 +21,6 @@ Checked Nov 23, 2026 against Microsoft Learn, `Azure-Samples/ExternalPhoneProvid
 
 ---
 
-*Harrison Greanias · Loungeless. Lounge less, do more.*
+*Harrison Greanias · [Loungeless](https://loungeless.com). Lounge less, do more.*
 
 *Disclosure: I work at Vonage. These thoughts are my own, and I'm not representing Vonage.*

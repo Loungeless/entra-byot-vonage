@@ -300,6 +300,6 @@ Decision table:
 - Entra log latency: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-log-latency
 - Entra diagnostic settings: https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-diagnostic-settings-logs-options
 
-*Harrison Greanias · Loungeless.*
+*Harrison Greanias · [Loungeless](https://loungeless.com).*
 
 *Disclosure: I work at Vonage. These thoughts are my own, and I'm not representing Vonage.*
