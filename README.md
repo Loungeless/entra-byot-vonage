@@ -16,6 +16,7 @@ Written up on [Loungeless](https://loungeless.substack.com):
 
 - **Part 1, the overview:** [*Microsoft Is Hanging Up on Your MFA Texts*](https://loungeless.substack.com/p/microsoft-is-hanging-up-on-your-mfa)
 - **Part 2, the build guide:** [*Building Entra ID BYOT with Vonage Verify v2*](https://loungeless.substack.com/p/building-entra-id-byot-with-vonage)
+- **Why this spec exists:** [*Technical Docs Should Not Be Written for Humans Anymore*](https://loungeless.substack.com/p/technical-docs-should-not-be-written)
 
 Checked Nov 23, 2026 against Microsoft Learn, `Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample` (commit `51d5ac9`), and Vonage's public docs. Dates, APIs, and limits change, so confirm anything critical against the sources listed in the guide.
 

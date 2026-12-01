@@ -5,6 +5,7 @@ updated: 2026-11-23
 companion_articles:
   part_1: "Microsoft Is Hanging Up on Your MFA Texts" — https://loungeless.substack.com/p/microsoft-is-hanging-up-on-your-mfa
   part_2: "Building Entra ID BYOT with Vonage Verify v2" — https://loungeless.substack.com/p/building-entra-id-byot-with-vonage
+  ai_docs_essay: "Technical Docs Should Not Be Written for Humans Anymore" — https://loungeless.substack.com/p/technical-docs-should-not-be-written
 checked_against: Microsoft Learn, Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample (commit 51d5ac9), Vonage public developer docs
 ---
 
